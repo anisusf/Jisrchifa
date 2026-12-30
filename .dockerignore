@@ -1,0 +1,7 @@
+.git
+.env
+.env.*
+vendor/
+.php-cs-fixer.cache
+.php-cs-fixer.dist.php
+.htaccess
